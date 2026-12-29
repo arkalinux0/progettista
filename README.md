@@ -54,8 +54,6 @@ flowchart TD
 
 Poi apri una sessione nuova. Se avevi installato la versione con il vecchio nome, `proget`, toglila: altrimenti ne avresti due.
 
-La repo è privata, quindi Claude Code usa le credenziali git già presenti sul computer e non le chiede. Se non riesce ad accedere, lancia `gh auth login` e poi `gh auth setup-git`.
-
 **Aggiornare:** `/plugin`, scheda **Marketplaces**, `progettista`, **Update marketplace**. Nello stesso menu puoi attivare l'aggiornamento automatico. Ogni modifica caricata sul ramo principale vale come versione nuova: per questo `plugin.json` non ha un numero di versione.
 
 **Sessioni cloud e altri dispositivi:** i plugin installati sul computer lì non arrivano. Aggiungilo al tuo account da [claude.ai/customize/plugins](https://claude.ai/customize/plugins).
@@ -156,5 +154,10 @@ progettista/
 ├── .claude-plugin/        permette di installarla come plugin
 ├── skills/progettista/
 │   └── SKILL.md           le istruzioni che Claude segue
+├── LICENSE
 └── README.md
 ```
+
+## Licenza
+
+[MIT](LICENSE): usala, modificala e condividila liberamente.
