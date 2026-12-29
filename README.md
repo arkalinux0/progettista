@@ -40,7 +40,8 @@ flowchart TD
 - **A volte la cosa giusta è non costruire.** Se esiste già qualcosa che basta, te lo dice.
 - **Verificare, non ricordare.** Prezzi, versioni e licenze si controllano online.
 - **Prima misura, poi compra.** Il rischio più grande si prova per primo, spendendo poco.
-- **Poco da leggere.** Tre messaggi; i dettagli stanno nel documento.
+- **Decidi tu cosa si costruisce.** Le domande e i due stop ci sono sempre, anche per le cose piccole.
+- **Poco da leggere.** Tre messaggi; i dettagli stanno nel documento. Per le cose piccole il progetto resta entro 40 righe.
 
 ## Installazione
 
@@ -52,6 +53,22 @@ Per la ricerca serve l'accesso al web. Se la rete blocca dei siti, la skill lo d
 
 ## Stato: in prova
 
+Versione attuale: **7**, non ancora provata.
+
+### Prova dal vivo (versione 6)
+
+La stessa frase in tre sessioni: «vorrei creare un sito locale in 2D con un acquario ASCII, vorrei però che l'utente possa interagirci».
+
+| | Con `proget` | Con `agent-office` | Claude senza niente installato |
+|---|---|---|---|
+| Prima del codice | Si ferma al progetto | Si ferma all'architettura | Costruisce subito, senza chiedere |
+| Cerca cosa esiste già | Sì, 4 progetti confrontati | Non risulta dai documenti | Non risulta dai documenti |
+| Documenti | 1 | 5 | 1, scritto dopo e su richiesta |
+
+Chi l'ha provata non ha gradito che Claude da solo costruisse senza chiedere. Il progetto di `proget` era però troppo lungo per una cosa così piccola, e metteva al primo passo la velocità invece del piacere d'uso: la versione 7 corregge questi due punti. Resta da valutare la comodità.
+
+### Prove simulate
+
 Confronti tra agenti con le stesse informazioni, uno con la skill e uno senza. Punteggi su 100.
 
 | Prova | Versione | Con la skill | Senza |
@@ -62,9 +79,9 @@ Confronti tra agenti con le stesse informazioni, uno con la skill e uno senza. P
 Da leggere con cautela: sono due sole prove simulate, e 60 punti su 100 li ha assegnati Claude, che ha anche scritto la skill. Gli altri 40 sono di una persona, che nella seconda prova ha votato senza sapere quale fosse quale.
 
 **Limiti noti**
-- Nella seconda prova il distacco è sotto i 10 punti fissati come obiettivo.
-- In entrambe, il voto al solo progetto è stato più alto senza la skill.
-- Non è ancora stata provata installata, in una conversazione vera.
+- Nella seconda prova simulata il distacco è sotto i 10 punti fissati come obiettivo.
+- In entrambe le prove simulate, il voto al solo progetto è stato più alto senza la skill.
+- È stata provata dal vivo una sola volta, su un'idea piccola.
 - Se è presente anche la skill `agent-office`, non è verificato quale delle due parta da sola: usa `/proget`.
 
 ## File
