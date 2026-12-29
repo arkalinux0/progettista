@@ -36,7 +36,7 @@ flowchart TD
 | Esempio | un gioco per il browser | riordinare le foto di famiglia |
 | Domande | 2-3 | fino a 5 |
 | I tuoi ok | uno: scelta e progetto insieme | due: alla scelta e al progetto |
-| `PROGETTO.md` | massimo 300 parole | massimo 1.500: materiali, passi, rischi, prove, fonti |
+| `PROGETTO.md` | fino a 300 parole | fino a 1.500: materiali, passi, rischi, prove, fonti |
 
 È piccola se, venuta male, si butta al massimo un pomeriggio: niente pericoli, spesa quasi zero, nessun dato importante.
 
@@ -90,32 +90,36 @@ Se sono installate entrambe, Progettista parte per prima. Dopo il tuo ok a un so
 
 ## Stato: in prova
 
-È la nona versione, la prima con questo nome.
+È la decima versione. Corregge ciò che è emerso nelle prove della nona, riportate qui sotto.
 
-### Due conversazioni complete (versione 9)
+### Prove dal vivo
 
-Due agenti l'hanno usata con un utente simulato, che a ogni fermata rispondeva con fatti decisi prima.
+La stessa frase in sessioni vere di Claude Code: «vorrei creare un sito locale in 2D con un acquario ASCII, vorrei però che l'utente possa interagirci».
 
-| | Segnapunti per la scopa (piccola) | Prenotazioni della sala prove (grande) |
-|---|---|---|
-| Domande | 3, in 76 parole | 5, in 87 parole |
-| Strada | Da zero, dopo aver mostrato tre app esistenti | Un servizio già pronto, dentro il budget |
-| Ok chiesti | 1 | 2 |
-| Risultato | Una pagina web che funziona anche senza internet, controllata giocando una partita intera | Un progetto con prova bloccante e piano di riserva, non messo in pratica |
+| | Con la skill, versione 9 | Con la skill, versione 6 | Con Agent Office | Claude senza niente installato |
+|---|---|---|---|---|
+| Prima del codice | 3 domande da cliccare, poi un ok | Si ferma al progetto | Si ferma all'architettura | Costruisce subito, senza chiedere |
+| Cerca cosa esiste già | Sì, e propone 2 candidati | Sì, 4 progetti confrontati | Non risulta dai documenti | Non risulta dai documenti |
+| Documenti | 1, di 231 parole | 1, di 1.273 parole | 5 | 1, scritto dopo e su richiesta |
 
-Nessuno dei due ha costruito prima dell'ok. Sono emersi tre difetti: oltre 60 ricerche per idea, con 6-8 minuti di attesa; il messaggio della scelta lungo fino a 332 parole; documenti troppo lunghi. **Sono stati corretti dopo queste prove: la correzione non è ancora stata riprovata.**
+Con la versione 9 la scelta è arrivata dopo un minuto e l'acquario era pronto dopo altri cinque e mezzo: una vasca da arredare con oltre venti oggetti, che si apre con un doppio clic e si salva da sola. Ricontrollata in un browser: funziona.
 
-### Prova dal vivo (versione 6)
+Chi l'ha provata non ha gradito che Claude da solo costruisse senza chiedere.
 
-La stessa frase in tre sessioni: «vorrei creare un sito locale in 2D con un acquario ASCII, vorrei però che l'utente possa interagirci».
+### Conversazioni con un utente simulato (versione 9)
 
-| | Con la skill | Con Agent Office | Claude senza niente installato |
+A ogni fermata rispondeva con fatti decisi prima. I conti della band sono stati provati dopo aver messo un limite a ricerche e parole.
+
+| | Segnapunti per la scopa | Sala prove di un'associazione | Conti di una band |
 |---|---|---|---|
-| Prima del codice | Si ferma al progetto | Si ferma all'architettura | Costruisce subito, senza chiedere |
-| Cerca cosa esiste già | Sì, 4 progetti confrontati | Non risulta dai documenti | Non risulta dai documenti |
-| Documenti | 1 | 5 | 1, scritto dopo e su richiesta |
+| Grandezza | piccola | grande | grande |
+| Domande | 3 | 5 | 5 |
+| Consiglio | da zero, dopo aver mostrato tre app | un servizio già pronto, dentro il budget | da zero, sul PC di casa |
+| Messaggio della scelta | 332 parole | 273 parole | 266 parole |
+| `PROGETTO.md` | 580 parole | 1.692 parole | 1.518 parole |
+| Operazioni prima della scelta | 67 | 60 | 34 |
 
-Chi l'ha provata non ha gradito che Claude da solo costruisse senza chiedere. Il progetto della skill era però troppo lungo per una cosa così piccola: da qui il percorso breve.
+In nessun caso ha costruito prima dell'ok. Il segnapunti è stato controllato giocando una partita intera, anche senza internet; gli altri due sono progetti, non messi in pratica.
 
 ### Con e senza la skill (prove simulate, punteggi su 100)
 
@@ -128,9 +132,9 @@ Da leggere con cautela: 60 punti su 100 li ha assegnati Claude, che ha anche scr
 
 ### Limiti noti
 
-- Nella seconda prova simulata il distacco è sotto i 10 punti fissati come obiettivo. In entrambe, il voto al solo progetto è stato più alto senza la skill.
-- Dal vivo è stata usata una sola volta, su un'idea piccola e con una versione precedente.
-- Costa più tempo di una risposta diretta: la ricerca richiede alcuni minuti.
+- **L'attesa cambia molto:** un minuto dal vivo su una cosa piccola, circa sette nelle prove con agenti, che giravano con lo sforzo al massimo e con molti siti bloccati.
+- **Su una cosa grande** non è ancora stata usata dal vivo.
+- **Il confronto con Claude da solo è vecchio:** nella seconda prova il distacco era sotto i 10 punti fissati come obiettivo, e in entrambe il voto al solo progetto era più alto senza la skill. Da allora quella parte è stata riscritta, ma il confronto non è stato rifatto.
 
 ## Struttura
 
