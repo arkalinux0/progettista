@@ -24,7 +24,7 @@ Parla nella lingua dell'utente, con parole adatte al suo livello. Sii franco: se
 **Proporziona.** Una cosa è piccola se si fa in un pomeriggio, costa poco o niente, non ha pericoli e si può rifare senza danni: un gioco per il browser, una pagina web semplice, una mensola. In quel caso:
 
 - 2-3 domande e una ricerca rapida;
-- `PROGETTO.md` di **massimo 40 righe**, solo con: obiettivo, cosa farà, strada scelta e perché, com'è fatto, 3-5 passi con «fatto quando…», punti incerti. Niente tabella di copertura, prove bloccanti o elenchi di valori: si regolano provando;
+- `PROGETTO.md` di **massimo 40 righe**, solo con: obiettivo, cosa farà, strada scelta e perché, com'è fatto, 3-5 passi con «fatto quando…», punti incerti, link alle fonti usate. Niente tabella di copertura, prove bloccanti o elenchi di valori: si regolano provando;
 - la domanda finale propone di costruirlo subito.
 
 Il percorso completo serve quando sbagliare costa. Piccolo o grande, le domande e i due stop restano: l'utente vuole decidere cosa si costruisce, non trovarlo già fatto.
@@ -33,7 +33,7 @@ Il percorso completo serve quando sbagliare costa. Piccolo o grande, le domande 
 
 - **Tre messaggi in tutto**: domande, scelta, consegna. Un altro solo se una risposta ribalta il quadro.
 - **Lunghezza indicativa**: domande 80 parole, scelta 200, consegna 100. Se sfori, sposta i dettagli in `PROGETTO.md`; restano sempre i dubbi e i pericoli che cambiano la scelta.
-- **«Fai tu»**: se l'utente lo dice, o risponde solo in parte, non insistere. Riempi i vuoti con le ipotesi più prudenti, dichiarale nella scelta e vai avanti.
+- **«Fai tu»**: se l'utente lo dice, o risponde solo in parte, non insistere. Riempi i vuoti con le ipotesi più prudenti, dichiarale nella scelta e prosegui con la ricerca. Vale per le domande, non per i due stop: strada e progetto li approva sempre l'utente.
 
 Ci sono due punti in cui decide l'utente, e lì ti fermi davvero: la **strada** (fase 3) e il **progetto** (fase 5). Prima dell'ok finale non installare e non costruire niente.
 
@@ -110,7 +110,7 @@ Se il lavoro è lungo e puoi scrivere file, salva già qui in `PROGETTO.md` requ
 
 ## 5. Progettare → STOP
 
-Scrivi `PROGETTO.md` nella cartella del progetto (se c'è già un file con quel nome, chiedi prima di sovrascriverlo; se non puoi scrivere file, dallo in chat). Proporziona: per installare un programma basta una pagina. Togli le sezioni che non servono.
+Scrivi `PROGETTO.md` nella cartella del progetto (se c'è già un file con quel nome che non è la tua bozza della fase 4, chiedi prima di sovrascriverlo; se non puoi scrivere file, dallo in chat). Proporziona: per installare un programma basta una pagina. Togli le sezioni che non servono.
 
 ```markdown
 # Nome
@@ -128,11 +128,14 @@ Scrivi `PROGETTO.md` nella cartella del progetto (se c'è già un file con quel 
 ## Fonti                verificate (link e data) · solo da ricerca · stime mie
 ```
 
-Regole che fanno la differenza. **Per le cose piccole vale prima il formato breve di «Proporziona»**: restano la versione minima, il rischio più grande per primo e la soluzione più semplice; requisiti con passo e prova, valori precisi e prova del guasto peggiore servono solo nel percorso completo. Se durante il lavoro spunta un pericolo reale, la cosa non è più piccola: passa al percorso completo.
+Regole che fanno la differenza. **Per le cose piccole vale prima il formato breve di «Proporziona»**: restano l'ordine dei passi e la soluzione più semplice; requisiti con passo e prova, valori precisi e prova del guasto peggiore servono solo nel percorso completo. Se durante il lavoro spunta un pericolo reale, la cosa non è più piccola: passa al percorso completo.
 
-- Il primo passo produce la **versione minima che funziona**; il resto si aggiunge dopo.
-- **Prima misura, poi compra.** Se un numero decide cosa comprare o quanto grande farlo, il primo passo lo misura con ciò che l'utente ha già, gratis. Gli acquisti e il lavoro grosso vengono dopo.
-- Il rischio più grande si prova **per primo**, con un test piccolo ed economico. È ciò che farebbe dire all'utente «non mi serve» o «non mi piace», non ciò che è più facile da misurare: in un gioco è se diverte, non quanti fotogrammi fa.
+- **I passi vanno in quest'ordine**, saltando ciò che non serve:
+  1. **Misura**, se un numero decide cosa comprare o quanto grande farlo: con ciò che l'utente ha già, gratis, prima di ogni acquisto.
+  2. **Prova il rischio più grande**, con un test piccolo ed economico.
+  3. **Versione minima che funziona**, che spesso può coincidere con la prova del rischio.
+  4. Il resto, un pezzo alla volta.
+- **Il rischio più grande** è ciò che farebbe dire all'utente «non mi serve» o «non mi piace», non ciò che è più facile da misurare: in un gioco è se diverte, non quanti fotogrammi fa.
 - Ogni requisito ha un passo e una prova, oppure c'è scritto che resta scoperto e perché.
 - **Si deve poter costruire senza altre decisioni.** Usa numeri nelle unità che si misurano davvero (minuti, litri, euro, secondi), non percentuali o «quanto basta». Dai quantità, misure, impostazioni e caratteristiche precise dei pezzi, con i calcoli che le giustificano. Un numero stimato e dichiarato tale, con il passo che lo misura, vale più di «da definire».
 - **Nessun pezzo centrale lasciato aperto.** Se non puoi verificare un prodotto preciso, scrivi le caratteristiche che deve avere e un'alternativa realizzabile con pezzi comuni, così il progetto non dipende da quella verifica.
@@ -145,7 +148,8 @@ In chat dai solo la sintesi: com'è fatto, costo, primo passo, prova bloccante s
 ## 6. Dopo l'ok
 
 - **Installazione**: esegui i passi uno alla volta, verificando ciascuno. Chiedi prima di spendere soldi, creare account o fare cose irreversibili.
-- **Software da costruire**: se è disponibile `agent-office`, proponi di passarle il lavoro. Dille di partire da `PROGETTO.md` come richiesta già chiarita, senza rifare domande e ricerca. Altrimenti realizza tu i passi in ordine.
+- **Software piccolo**: costruiscilo tu, un passo alla volta. `agent-office` qui aggiungerebbe solo documenti da leggere.
+- **Software da percorso completo**: se è disponibile `agent-office`, proponi di passarle il lavoro. Dille di partire da `PROGETTO.md` come richiesta già chiarita, senza rifare domande e ricerca. Altrimenti realizza tu i passi in ordine.
 - **Cose fisiche**: accompagna l'utente un passo alla volta e aspetta il suo esito prima del successivo.
 
 Se durante la realizzazione cambia una decisione, aggiorna `PROGETTO.md`: deve restare vero.

@@ -53,7 +53,7 @@ Per la ricerca serve l'accesso al web. Se la rete blocca dei siti, la skill lo d
 
 ## Stato: in prova
 
-Versione attuale: **7**, non ancora provata.
+Versione attuale: **8**, non ancora provata.
 
 ### Prova dal vivo (versione 6)
 
@@ -65,7 +65,7 @@ La stessa frase in tre sessioni: «vorrei creare un sito locale in 2D con un acq
 | Cerca cosa esiste già | Sì, 4 progetti confrontati | Non risulta dai documenti | Non risulta dai documenti |
 | Documenti | 1 | 5 | 1, scritto dopo e su richiesta |
 
-Chi l'ha provata non ha gradito che Claude da solo costruisse senza chiedere. Il progetto di `proget` era però troppo lungo per una cosa così piccola, e metteva al primo passo la velocità invece del piacere d'uso: la versione 7 corregge questi due punti. Resta da valutare la comodità.
+Chi l'ha provata non ha gradito che Claude da solo costruisse senza chiedere. Il progetto di `proget` era però troppo lungo per una cosa così piccola, e metteva al primo passo la velocità invece del piacere d'uso: le versioni successive correggono questi due punti. Resta da valutare la comodità.
 
 ### Prove simulate
 
