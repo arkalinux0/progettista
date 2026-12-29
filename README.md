@@ -35,13 +35,13 @@ flowchart TD
 |---|---|---|
 | Esempio | un gioco per il browser | riordinare le foto di famiglia |
 | Domande | 2-3 | fino a 5 |
-| I tuoi ok | uno: scelta e progetto insieme | due: alla scelta e al progetto |
+| I tuoi ok | uno: scelta e progetto insieme | due: alla scelta e al progetto. Con [Agent Office](#con-agent-office) un terzo, all'architettura |
 | `PROGETTO.md` | fino a 300 parole | fino a 1.500: materiali, passi, rischi, prove, fonti |
 
 È piccola se, venuta male, si butta al massimo un pomeriggio: niente pericoli, spesa quasi zero, nessun dato importante.
 
 - **Non hai voglia di rispondere?** Scrivi «fai tu»: usa le ipotesi più prudenti e te le dice. L'ok resta sempre tuo.
-- **Lavoro interrotto?** Riapri la cartella e scrivi `/progettista`: riparte dallo stato scritto in `PROGETTO.md`.
+- **Lavoro interrotto?** Riapri la cartella e scrivi `/progettista`: riparte dallo stato scritto in `PROGETTO.md`. Se la costruzione era già in mano ad Agent Office, riprende con quello.
 - **Vuoi solo sapere se esiste già?** Chiedilo: cerca, ti risponde e si ferma lì.
 
 ## Installazione
@@ -86,11 +86,20 @@ Quando ti chiedo di creare, costruire o progettare qualcosa e non c'è ancora un
 
 Progettista decide con te **cosa** fare. [Agent Office](https://github.com/arkalinux0/agent-office) decide **come** scriverlo, e lo scrive.
 
-Se sono installate entrambe, Progettista parte per prima. Dopo il tuo ok a un software grande gli passa `PROGETTO.md`, così non rifà domande e ricerca. Per le cose piccole non lo usa: aggiungerebbe solo documenti da leggere. Se Agent Office non c'è, segue da sola i passi del progetto.
+Se sono installate entrambe, su un software grande va così:
+
+1. Progettista fa le domande, cerca, ti fa scegliere la strada (**primo ok**) e scrive `PROGETTO.md` (**secondo ok**).
+2. Fa le misure e la prova del rischio più grande, perché possono ancora cambiare il progetto.
+3. Passa il lavoro ad Agent Office, che non rifà domande e ricerche: prepara l'architettura e te la mostra, partendo da ciò che aggiunge o cambia (**terzo ok**).
+4. Agent Office costruisce da solo fino alla fine e controlla i requisiti di `PROGETTO.md` uno per uno.
+
+Vale anche al contrario: se lanci `/office` su un'idea ancora da definire, Agent Office chiama prima Progettista. Serve Agent Office 1.3.0 o successivo.
+
+Per le cose piccole Agent Office non si usa: aggiungerebbe solo documenti da leggere. Se non è installato, Progettista segue da sola i passi del progetto.
 
 ## Stato: in prova
 
-È la decima versione. Corregge ciò che è emerso nelle prove della nona, riportate qui sotto.
+È l'undicesima versione. Collega a pieno [Agent Office](#con-agent-office); la parte che progetta è quella della decima, che corregge ciò che è emerso nelle prove della nona, riportate qui sotto.
 
 ### Prove dal vivo
 
@@ -120,6 +129,10 @@ A ogni fermata rispondeva con fatti decisi prima. I conti della band sono stati 
 | Operazioni prima della scelta | 67 | 60 | 34 |
 
 In nessun caso ha costruito prima dell'ok. Il segnapunti è stato controllato giocando una partita intera, anche senza internet; gli altri due sono progetti, non messi in pratica.
+
+### Il passaggio ad Agent Office (versione 11)
+
+Provato con un utente simulato su un progetto già scritto, i conti di una band. Dopo l'ok ha fatto la prova del rischio, l'ha annotata in `PROGETTO.md`, ha segnalato un punto che il progetto lasciava ambiguo e ha passato il lavoro, dicendo già prima che ci sarebbe stato un ultimo ok sull'architettura. Agent Office è ripartito da lì fino all'architettura, senza rifare domande né la prova. La costruzione intera non è ancora stata provata.
 
 ### Con e senza la skill (prove simulate, punteggi su 100)
 

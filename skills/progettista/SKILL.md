@@ -27,7 +27,7 @@ Sii franco: se l'idea ha un problema serio, o se esiste già qualcosa che basta,
 
 ## Da dove partire
 
-- Se nella cartella c'è già un `PROGETTO.md` su questa idea, riprendi dal punto scritto in «Stato», senza rifare domande.
+- Se nella cartella c'è già un `PROGETTO.md` su questa idea, riprendi dal punto scritto in «Stato», senza rifare domande. Se c'è anche `.agent-office/`, riprendi con la skill `agent-office`.
 - Se l'utente non ha detto cosa vuole, chiedi solo quello.
 - Se chiede soltanto se esiste già qualcosa, cerca e rispondi con i candidati e un consiglio, senza farne un progetto.
 
@@ -92,7 +92,7 @@ Poi cerca sulla strada scelta: prima le fonti primarie (documentazione ufficiale
 - **Da una base**: com'è fatta, dove si estende, come ricevere gli aggiornamenti dell'originale. Se la licenza manca o vieta il riuso, puoi studiarla ma non copiarne codice, disegni o testi.
 - **Da zero**: come l'hanno risolto gli altri, tecnologie o materiali adatti, errori tipici di chi ci ha provato.
 
-Per le scelte importanti confronta due alternative prima di decidere; se due fonti si contraddicono, di' quale segui e perché. Quando ogni scelta importante ha una fonte, fermati: oltre è rinvio. Se scopri qualcosa che ribalta la decisione dell'utente, torna da lui prima di continuare.
+Per le scelte importanti confronta due alternative prima di decidere; se due fonti si contraddicono, di' quale segui e perché. Quando ogni scelta importante ha una fonte, fermati. Se scopri qualcosa che ribalta la decisione dell'utente, torna da lui prima di continuare.
 
 ## 5. Il progetto
 
@@ -102,9 +102,9 @@ Chi costruisce deve poter seguire i passi senza leggere il resto: prima ciò che
 
 ```markdown
 # Nome
-Stato: bozza | approvato il … | in costruzione, passo N | finito
+Stato: bozza | approvato il … | in costruzione, fatto il passo N | finito
 ## In breve            cosa fa, per chi, cosa NON fa, costo totale
-## Requisiti           indispensabili e desiderabili, ognuno con il passo che lo prova
+## Requisiti           numerati, indispensabili e desiderabili, ognuno con il passo che lo prova
 ## Com'è fatto         le parti e come si parlano, misure e impostazioni, uno schema se aiuta
 ## Materiali e costi   pezzo, caratteristiche, quantità, prezzo, totale
 ## Passi               in ordine, ognuno con «fatto quando…»
@@ -138,9 +138,9 @@ Quando è pronto, solo per le cose grandi, scrivi in chat circa 100 parole: com'
 
 ## 6. Dopo l'ok
 
-Scrivi l'ok in «Stato» e tieni vero il documento: se una decisione cambia, aggiornalo. L'ok al progetto non copre soldi, account e cose irreversibili: per quelle chiedi ogni volta.
+Scrivi l'ok in «Stato» e, se una decisione cambia, aggiorna il documento. L'ok non copre soldi, account e cose irreversibili: per quelle chiedi ogni volta.
 
+- **Software grande**: fai prima misure e prova del rischio, che possono ancora cambiare il progetto, e scrivi in «Stato» l'ultimo passo fatto. Poi, se c'è la skill `agent-office` (o `agent-office:agent-office`), lanciala: parte da `PROGETTO.md`, mostra l'architettura per l'ultimo ok e costruisce da sola. Se non c'è, segui i passi.
+- **Cose fisiche**: un passo alla volta, aspettando l'esito dell'utente.
 - **Pronto**: installa un passo alla volta, verificandolo.
 - **Cosa piccola**: costruiscila fino in fondo e provala tu. Poi, in circa 100 parole, di' come si usa, cosa hai controllato e cosa si può regolare.
-- **Software grande**: se c'è `agent-office`, passagli il lavoro partendo da `PROGETTO.md`, già chiarito e approvato: niente domande o ricerche da rifare. Altrimenti segui i passi.
-- **Cose fisiche**: un passo alla volta, aspettando l'esito dell'utente.
