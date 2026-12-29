@@ -116,7 +116,7 @@ A ogni fermata rispondeva con fatti decisi prima. I conti della band sono stati 
 | Domande | 3 | 5 | 5 |
 | Consiglio | da zero, dopo aver mostrato tre app | un servizio già pronto, dentro il budget | da zero, sul PC di casa |
 | Messaggio della scelta | 332 parole | 273 parole | 266 parole |
-| `PROGETTO.md` | 580 parole | 1.692 parole | 1.518 parole |
+| `PROGETTO.md` | 580 parole | 1.692 parole | 1.498 parole |
 | Operazioni prima della scelta | 67 | 60 | 34 |
 
 In nessun caso ha costruito prima dell'ok. Il segnapunti è stato controllato giocando una partita intera, anche senza internet; gli altri due sono progetti, non messi in pratica.
