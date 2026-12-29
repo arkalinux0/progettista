@@ -1,0 +1,15 @@
+{
+  "name": "progettista",
+  "description": "Progettista: da un'idea a un progetto approvato, prima di costruire.",
+  "owner": {
+    "name": "arkalinux0",
+    "url": "https://github.com/arkalinux0"
+  },
+  "plugins": [
+    {
+      "name": "progettista",
+      "source": "./",
+      "description": "Da un'idea a un progetto approvato, prima di costruire: domande, ricerca, scelta e un solo documento."
+    }
+  ]
+}

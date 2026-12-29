@@ -1,0 +1,18 @@
+{
+  "name": "progettista",
+  "description": "Da un'idea a un progetto approvato, prima di costruire: poche domande, ricerca di ciò che esiste già, scelta della strada e un solo documento da seguire.",
+  "author": {
+    "name": "arkalinux0",
+    "url": "https://github.com/arkalinux0"
+  },
+  "homepage": "https://github.com/arkalinux0/progettista",
+  "repository": "https://github.com/arkalinux0/progettista",
+  "keywords": [
+    "progettazione",
+    "idee",
+    "ricerca",
+    "software",
+    "fai-da-te",
+    "italiano"
+  ]
+}
